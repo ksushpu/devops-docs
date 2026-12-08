@@ -12,5 +12,3 @@ Actions.
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://ksushpu.github.io/devops-docs/`.
-
-(missing-page.md)
