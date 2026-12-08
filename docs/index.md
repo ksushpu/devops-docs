@@ -13,4 +13,4 @@ Actions.
 
 Адрес будущего сайта: `https://ksushpu.github.io/devops-docs/`.
 
-(missing-page.md)
+[Несуществующая ссылка](missing-page.md)
